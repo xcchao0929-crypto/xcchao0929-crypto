@@ -9,15 +9,15 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-11-29（11:30 补跑，窗口 25h30m）**
-> Top 1 `mattpocock/skills` **334,853 ★**（+563）· Top10 合计 **4,831** · 🎯 **预测 8/8**
-> 🧷 **8/8 不值得庆祝**：其中 3 条贴着区间边缘过（`obsidian` +299 / 上界 300、`BugHunter` +1,256 / 下界 1,200、`archify` +268 / 下界 250）→ 说明区间太窄刚好被兜住，**满盘先查贴边数**
-> 🔥 `Claude-BugHunter` **+1,256 第五日连爆**（27,410），性质第一次升级：从「修自己」变成「**发现三个净新增 fail-open 漏洞**」（percent-host / IDNA 2008 / H1 scope 分页）→ 「用户多→报告多→修得多→更可信」的正反馈
-> 🔥 `app-store-compliance` 发 **v2.5.4**，+718（+9.03%），六日曲线 986/885/612/549/890/718 是**震荡高位不是趋势**
-> ✅ 昨天换的「多日尾巴」模型首次命中（`obsidian` 给 150~300，实际 +299）——**换模型比调区间有效**
-> 🆕 `career-ops` **85,403**（AI 求职 agent：按 CV 打 1~5 分 + ATS 简历 + 投递追踪，靠 `plugin` 查询才抓到）· `context-mode` 34,567（把工具输出挡在上下文外，和 caveman 是同一问题的两种解法）
-> ⚠️ 取数事故：GraphQL 挂起 16~18 分钟（改 curl 90s 才拿到）、Trending HTML 结构疑似变化抓取失败
-> 连续三十二日无断档
+> **最新一期 · 2026-11-30（10:00，窗口 22h30m）**
+> Top 1 `mattpocock/skills` **335,625 ★**（+772）· Top10 合计 4,502（折成每小时 200 星，昨 189 → 实际 +5.8%）· 🎯 **预测 6/8**
+> ❌ 两条错在同一件事——**衰减**：`obsidian-skills` 尾巴第 4 天零衰减，我给 150~300 实际 **+409**；`anthropics/skills` 14 天零提交，我照抄昨天给 400~600 实际 **+381**。新规矩：**无提交要乘衰减系数，尾巴按已跑天数最大值给**
+> 🔥 `Claude-BugHunter` **第六日 +1,259**（28,669），首次出现 **GHSA 编号**（PyPI 包名隔离 / dashboard DNS rebinding / curl 探针注入）→ 有外部安全研究者报漏洞，可信度再上一档
+> 🔥 `stitch-skills` **+734（+5.40%）**，Google Labs 集中修安全债（跨域截图泄漏）· `app-store-compliance` **开始做 agent skills 插件市场（#2440）**，从 playbook 变平台
+> 🏅 **第 10 名争夺开始**：`caveman` 123,722 vs `taste-skill` 123,089，差距 868 → **633**
+> 🆕 `github/awesome-copilot` **41,673**（GitHub 官方 skills/agents/plugins/hooks，第二个官方目录型仓库）
+> ✅ 取数恢复：22 秒跑完（昨日 90 分钟），Trending 通道恢复，`sponsors/` 误抓已修
+> 连续三十三日无断档
 <!-- LATEST:END -->
 
 ---
