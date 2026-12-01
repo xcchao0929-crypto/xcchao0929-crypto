@@ -9,15 +9,14 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-11-30（10:00，窗口 22h30m）**
-> Top 1 `mattpocock/skills` **335,625 ★**（+772）· Top10 合计 4,502（折成每小时 200 星，昨 189 → 实际 +5.8%）· 🎯 **预测 6/8**
-> ❌ 两条错在同一件事——**衰减**：`obsidian-skills` 尾巴第 4 天零衰减，我给 150~300 实际 **+409**；`anthropics/skills` 14 天零提交，我照抄昨天给 400~600 实际 **+381**。新规矩：**无提交要乘衰减系数，尾巴按已跑天数最大值给**
-> 🔥 `Claude-BugHunter` **第六日 +1,259**（28,669），首次出现 **GHSA 编号**（PyPI 包名隔离 / dashboard DNS rebinding / curl 探针注入）→ 有外部安全研究者报漏洞，可信度再上一档
-> 🔥 `stitch-skills` **+734（+5.40%）**，Google Labs 集中修安全债（跨域截图泄漏）· `app-store-compliance` **开始做 agent skills 插件市场（#2440）**，从 playbook 变平台
-> 🏅 **第 10 名争夺开始**：`caveman` 123,722 vs `taste-skill` 123,089，差距 868 → **633**
-> 🆕 `github/awesome-copilot` **41,673**（GitHub 官方 skills/agents/plugins/hooks，第二个官方目录型仓库）
-> ✅ 取数恢复：22 秒跑完（昨日 90 分钟），Trending 通道恢复，`sponsors/` 误抓已修
-> 连续三十三日无断档
+> **最新一期 · 2026-12-01（10:01，标准 24h 窗口）**
+> Top 1 `mattpocock/skills` **336,449 ★**（+824）· Top10 合计 **5,315**（折 221 星/小时，昨 200 → +10.5%）· 🎯 **预测 9/10**
+> ❌ 唯一错的是**我昨天刚立的规则**：给「14 天零提交」的 `anthropics/skills` 乘衰减 0.9 得 300~420，实际 **+476**（比昨天还多）→ 用单个数据点定规律的老毛病，改回「昨日 ± 20%」——**零提交不等于衰减**
+> 🔥 `Claude-BugHunter` **破 3 万**（30,269，+1,600，七连爆），但今日**零安全修复**，只更新了星数曲线图 → **安全类涨星跟披露有 24~48 小时时差**
+> 🔥 新机制浮出：**「被目录收录」**——`app-store-compliance` 做 skills-only 构建 + 隐私政策准备上目录，`stitch-skills` 加 antigravity 市场元数据（displayName / logo / suggestedPrompts）→ **agent 生态在抢目录位，改分发入口比改功能更能拉星**
+> 🏅 第 10 名差距 633 → **359**：`caveman` 124,004 vs `taste-skill` 123,645，两天内可能换位
+> 🔍 9 组查询 + 边界扫描 **今日零新发现** → 查询矩阵覆盖率到位，接下来防「新增品类盲区」（CLI 工具 / MCP server）
+> 连续三十四日无断档
 <!-- LATEST:END -->
 
 ---
