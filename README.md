@@ -9,15 +9,15 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-12-05（10:00，标准 24h 窗口）**
-> Top 1 `mattpocock/skills` **339,579 ★**（+939）· Top10 合计 **3,799**（剔 gstack 后 4,674，195 星/小时）· 🎯 **预测 8/12（贴边 2 条）**
-> 🔍 **发现矩阵第 4 次修正**：`skill in:name` 门槛 50,000 → **15,000**，一次挖出 **11 个**从未跟踪的 skill 仓库（最大 `reverse-skill` **45,761**，89 个 SKILL.md；含 **OpenAI / Google / Vercel 三个官方目录**）→ 跟踪池 69 → **81**
-> ⚠️ **`gstack` 十九日来首次负增长 −875**（142,518），但今天刚发 v1.108.0.0、12 小时 5 个提交、fork +326，**其余 68 个仓库无一负增长** → 判「单仓库回收」，非平台级、非降温，原因待核实
-> 🔥 `Claude-BugHunter` 十一连爆 +808（35,322），但增量下台阶：1,283 → 808
-> 🔴 `janestreet/agent_skills` +751（+4.91%），唯一提交仍是 11-30 的 CONTRIBUTING
-> 📌 新观察品类：MCP server 层（`context7` 65,890 · `chrome-devtools-mcp` 60,621）· agent 人格库 `msitarzewski/agency-agents` **173,141**（22 个部门、0 个 SKILL.md，单列不入榜）
-> 🧠 教训：前四天「零发现」只是「>3 万星没有」——「没发现」不等于「没有」，先查门槛盲区再下结论
-> 连续三十八日无断档
+> **最新一期 · 2026-12-06（10:22，窗口 24h22m）**
+> Top 1 `mattpocock/skills` **340,543 ★**（+964）· Top10 合计 **4,633**（190 星/小时）· 🎯 **预测 9/11**
+> 🔥 **`Claude-BugHunter` 十二连爆终结，断崖 −67%**：+808 → **+266**（35,588），十二天累计 +19,366。归因查得实——12-03 后提交退化为 `chore: regenerate skill index` / `docs/lint` / `docs(changelog)`，release 仍 v2.1 → **安全类爆红靠「每个新 GHSA」，不靠声誉**
+> 📌 **发现矩阵第 5 次修正**：清单层结构性缺口——`VoltAgent/awesome-design-md` **★134,885**（134 个 DESIGN.md，topics 明写 `awesome-list`）此前完全没进视野，新增 **L 组 `awesome in:name stars:>50000`**
+> 🆕 K 组第一个真收获：`hugohe3/ppt-master` **★82,591**（Claude Code plugin marketplace，PDF/DOCX → **原生可编辑** PPTX + 模板 + 旁白音频）
+> ✅ `gstack` +95 且发 v1.109.0.0 → 昨日 −875 确认为**单仓库回收**
+> 🔴 `janestreet/agent_skills` +662（+4.12%）连续第七天异常，全部提交只有 3 个
+> ⚙️ 取数 9m20s 事故 → 定位为串行查询 + 单条 40s×3 重试叠加，改 5 路并发 + 分阶段计时，实测 **13 秒**
+> 连续三十九日无断档
 <!-- LATEST:END -->
 
 ---
