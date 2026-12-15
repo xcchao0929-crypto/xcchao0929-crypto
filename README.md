@@ -9,15 +9,14 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-12-14（10:00，窗口 24h00m）**
-> Top 1 `mattpocock/skills` **346,364 ★**（+689）· Top10 合计 **4,878**（203.2 星/小时，**+1.18%**）· 🎯 **预测 15/19**
-> 🔥 **`heygen-com/hyperframes` +2,583（+2.60%）破 10 万**：双 release + 一天多修；**HeyGen 官方 AI 视频编辑器（HTML→MP4）**，直接对口抖音/口播「素材→成片」
-> 🎯 **`ponytail` 第三天 +1,399，还在加速**（888→1,214→1,399）→ **复合脉冲模型 4/4 验证通过**
-> 🎯 `context-mode` **+1,212**（12-13 三连发 v2.2.18/19/20），压缩类连续第五天领涨
-> 🕳️ **发现矩阵又漏 3.8 万星**：`VoltAgent/claude-code-skills` ★38,067（1000+ skills 目录）→ 建议当索引源每天扫
-> 📊 **清单层首次压过技能仓**：`agency-agents` 175,101、`awesome-llm-apps` 148,002 → 技能层 Top10 与纯星数榜分开列
-> ⚠️ `cloudflare/security-audit-skill` 第四天 +753 开始减速，仓库侧仍无动作 → 待核实
-> 🎯 `hindsight` +577（较昨 −50%）：**同类不同命**——压缩类有发版、记忆类无事件就回落
+> **最新一期 · 2026-12-15（10:00，窗口 24h00m）**
+> Top 1 `mattpocock/skills` **347,245 ★**（+881）· Top10 合计 **4,925**（205.2 星/小时，**+0.96%**）· 🎯 **预测 18/19**
+> ✅ **Trending 停 3 天后恢复**：一次挖回 6 个大仓（hermes-agent 272k · free-claude-code 80k · shannon 54k · llmfit 40k · openai/skills 29.9k · cursor/plugins 24.8k）
+> ⚠️ **`openai/skills` 已官方弃用** → 当前入口 `openai/plugins`（8.8k）——高星 ≠ 可用
+> 🔥 **`hyperframes` 第二天 +2,300**（两天 +4,883），趋势确认；Trending 1,514 与自算差 34%（UTC 自然日口径）
+> 🎯 `ponytail` 第四天 +1,148（开始减速）· `context-mode` 第五天 +1,211 · `cloudflare` 第五天 +607（单峰衰减）
+> 🆕 **`doorlessai/stickman-video-director` 11,783**：脚本→火柴人动画视频（配音/字幕/音效/20 风格，MIT）→ 抖音/口播链路直接可用
+> ⚠️ `free-claude-code` 80k：61 家 provider + 免费额度，与 `dsh-our-free-model` 同类风险 → 建议一起审
 <!-- LATEST:END -->
 
 ---
