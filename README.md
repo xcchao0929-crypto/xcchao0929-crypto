@@ -9,14 +9,12 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-12-15（10:00，窗口 24h00m）**
-> Top 1 `mattpocock/skills` **347,245 ★**（+881）· Top10 合计 **4,925**（205.2 星/小时，**+0.96%**）· 🎯 **预测 18/19**
-> ✅ **Trending 停 3 天后恢复**：一次挖回 6 个大仓（hermes-agent 272k · free-claude-code 80k · shannon 54k · llmfit 40k · openai/skills 29.9k · cursor/plugins 24.8k）
-> ⚠️ **`openai/skills` 已官方弃用** → 当前入口 `openai/plugins`（8.8k）——高星 ≠ 可用
-> 🔥 **`hyperframes` 第二天 +2,300**（两天 +4,883），趋势确认；Trending 1,514 与自算差 34%（UTC 自然日口径）
-> 🎯 `ponytail` 第四天 +1,148（开始减速）· `context-mode` 第五天 +1,211 · `cloudflare` 第五天 +607（单峰衰减）
-> 🆕 **`doorlessai/stickman-video-director` 11,783**：脚本→火柴人动画视频（配音/字幕/音效/20 风格，MIT）→ 抖音/口播链路直接可用
-> ⚠️ `free-claude-code` 80k：61 家 provider + 免费额度，与 `dsh-our-free-model` 同类风险 → 建议一起审
+> **最新一期 · 2026-12-16（10:00，窗口 24h00m）**
+> Top 1 `mattpocock/skills` **348,371 ★**（+1,126）· Top10 合计 **4,974**（207.2 星/小时，+1.0%）· 预测 **12/19**
+> 🔥 **`hyperframes` 第三天 +2,452**（三天 2,583/2,300/2,452，双版本）已成趋势主力；`OpenMontage` +937（fal.ai 新模型）；`mattpocock` +1,126
+> 🎯 6 个新入池仓分化：hermes-agent +725 · openai/plugins **+441（+5.0%，迁移效应）** · free-claude-code +419 · llmfit +368 · shannon +351
+> ⚠️ 预测回落 63.2%：6 处落空是衰减期对象（×0.5~0.75 而非 −20%）→ **§57/§58 新规则**
+> ⚠️ Trending 再次不可用（github.com 000）
 <!-- LATEST:END -->
 
 ---
