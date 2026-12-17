@@ -9,12 +9,12 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-12-16（10:00，窗口 24h00m）**
-> Top 1 `mattpocock/skills` **348,371 ★**（+1,126）· Top10 合计 **4,974**（207.2 星/小时，+1.0%）· 预测 **12/19**
-> 🔥 **`hyperframes` 第三天 +2,452**（三天 2,583/2,300/2,452，双版本）已成趋势主力；`OpenMontage` +937（fal.ai 新模型）；`mattpocock` +1,126
-> 🎯 6 个新入池仓分化：hermes-agent +725 · openai/plugins **+441（+5.0%，迁移效应）** · free-claude-code +419 · llmfit +368 · shannon +351
-> ⚠️ 预测回落 63.2%：6 处落空是衰减期对象（×0.5~0.75 而非 −20%）→ **§57/§58 新规则**
-> ⚠️ Trending 再次不可用（github.com 000）
+> **最新一期 · 2026-12-17（10:00，窗口 24h00m）**
+> Top 1 `mattpocock/skills` **349,676 ★**（+1,305）· Top10 合计 **5,002**（208.4 星/小时，+0.56%）· 预测 **19/20 · 95.0%**
+> 🔥 **`mattpocock/skills` 首破 1,300**（Trending 1,313 / 自算 1,305，最干净的 Trending→涨星闭环）· **`openai/plugins` +921（+9.97%）破万**（迁移加速）；`hyperframes` 第四天 +1,816 首度减速（Trending 2,118）
+> 🆕 **Trending 补上矩阵盲区 2 仓**：`shanraisshan/claude-code-best-practice`（71,375，Claude Code 最佳实践+skills）· `BitterSecurity/Decepticon`（18,019，自主红队 Agent）→ 跟踪池 **96 → 98**
+> 🎯 `ponytail` 止跌微升（766→781）· `context-mode` 第七天 +560
+> ⚠️ 12-16 `/tmp` 快照被清、51 个长尾仓基准丢失（已修：快照落盘 `tools/snapshots/`）→ **§61**
 <!-- LATEST:END -->
 
 ---
