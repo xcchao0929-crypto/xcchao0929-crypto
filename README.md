@@ -9,12 +9,12 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-12-17（10:00，窗口 24h00m）**
-> Top 1 `mattpocock/skills` **349,676 ★**（+1,305）· Top10 合计 **5,002**（208.4 星/小时，+0.56%）· 预测 **19/20 · 95.0%**
-> 🔥 **`mattpocock/skills` 首破 1,300**（Trending 1,313 / 自算 1,305，最干净的 Trending→涨星闭环）· **`openai/plugins` +921（+9.97%）破万**（迁移加速）；`hyperframes` 第四天 +1,816 首度减速（Trending 2,118）
-> 🆕 **Trending 补上矩阵盲区 2 仓**：`shanraisshan/claude-code-best-practice`（71,375，Claude Code 最佳实践+skills）· `BitterSecurity/Decepticon`（18,019，自主红队 Agent）→ 跟踪池 **96 → 98**
-> 🎯 `ponytail` 止跌微升（766→781）· `context-mode` 第七天 +560
-> ⚠️ 12-16 `/tmp` 快照被清、51 个长尾仓基准丢失（已修：快照落盘 `tools/snapshots/`）→ **§61**
+> **最新一期 · 2026-12-18（10:00，窗口 24h00m）**
+> Top 1 `mattpocock/skills` **350,906 ★**（+1,230）· Top10 合计 **4,914**（204.8 星/小时，−1.76%）· 预测 **19/22 · 86.4%**
+> 🔥 **`openai/plugins` +1,141（+11.23%）连续第二天放量**（两天 +2,062，Daybreak 0.1.14/0.1.15 两连发）· `mattpocock` +1,230（Trending 1,347）· `hyperframes` 第五天 +1,000（五连降）
+> 🆕 **Trending 挖到 Google 官方 `google-gemini/gemini-skills`**（6,002）；搜索矩阵补 4 仓：`vercel-labs/skills` 44k（npx skills 本体）· `video-shotcraft` 27.7k（AI 视频→剪映导出）· `NVIDIA/SkillSpector` 30k（skill 安全扫描）· `microsoft/SkillOpt` 20k → 池 **98 → 103**
+> ⚠️ `hindsight` +498 破上界（12-17 三提交，含 dsh memory 修复 #7680）；`janestreet` +760 无事件 → 待核实
+> ✅ 预测 19/22：3 条落空同根因（未套 §57）→ **§63 机械套规则 / §64 衰减前提=无新提交**
 <!-- LATEST:END -->
 
 ---
