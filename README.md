@@ -9,12 +9,12 @@
 ### 每天一份 AI 插件 / Skill 观察
 
 <!-- LATEST:START -->
-> **最新一期 · 2026-12-25（10:00，窗口 24h00m）**
-> Top 1 `mattpocock/skills` **356,952 ★**（+700）· Top10 合计 **5,318**（221.58 星/小时，**+4.95%**）· 预测 **23/25 · 92%**
-> 📈 **大盘连续第四日上涨**（5,067 → 5,318），历史第 2 高；十仓 3 升 1 平 6 降
-> 🔥 **`ui-ux-pro-max` +1,541（+0.91%）** → 170,140 ★（Trending 1,251 / 5 提交），连涨第三日；`ECC` +669 · `anthropics` +597 · `hyperframes` +520（v0.10.70）· `impeccable` +432 · `cinetic` +688
-> 🆕 **§73 首次触发**：8 个 ≥5k 连续 2 期候选入池（池 106 → **114**）——`obsidian-second-brain` 5,783（Obsidian 持久记忆）· `blender-skills` 7,399 · `marketing-engineering-skills` 10,189 等
-> ⚠️ 零负增长连续 18 天后中断（`oh-my-openagent` −4）；`gemini-skills` 落空 → 新增 **§74 衰减尾部平台化**；预测 23/25，判决题 1/4
+> **最新一期 · 2026-12-26（10:16，窗口 24h16m）**
+> Top 1 `mattpocock/skills` **357,536 ★**（+584）· Top10 合计 **5,154**（214.75 星/小时，**−3.08%**）· 预测 **25/25 · 100%**
+> 📉 **大盘连涨四日后回落**（5,318 → 5,154），仍为历史第 3 高；十仓 4 升 6 降
+> 🔥 **`ui-ux-pro-max` +1,704（+1.00%）** → 171,844 ★（5 提交；Trending 不可用），连涨第四日；`ECC` +794 · `hyperframes` +447（v0.10.73）· `Decepticon` +352 · `stickman` +351 · `impeccable` +305
+> 🆕 **§73 二次触发**：6 仓入池（池 114 → **120**）——`prompt-master` 17,450 · `Agent-Skills-for-Context-Engineering` 18,583 · `Skill_Seekers` 15,552 等；今日新候选 `gamedev-skills/awesome-gamedev-agent-skills` 18,122 · `Visualize` 3,028
+> ⚠️ Trending 不可用（预检 000）；新增 **§75 候选登记门槛 ≥3k → ≥2k**；预测 25/25，判决题 2/4
 <!-- LATEST:END -->
 
 ---
